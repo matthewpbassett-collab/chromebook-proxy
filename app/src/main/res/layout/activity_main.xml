@@ -32,7 +32,7 @@
             android:background="#1a1a1a"
             android:textColor="#eeeeee"
             android:hint="enter URL or site name"
-            android:hintTextColor="#444444"
+            android:textColorHint="#444444"
             android:padding="8dp"
             android:singleLine="true"
             android:imeOptions="actionGo"
