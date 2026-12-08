@@ -2,6 +2,7 @@ package com.axiom.browser
 
 import android.webkit.*
 import okhttp3.*
+import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.dnsoverhttps.DnsOverHttps
 import java.net.InetAddress
 
@@ -12,7 +13,7 @@ class DoHWebViewClient : WebViewClient() {
     private val doh: Dns by lazy {
         DnsOverHttps.Builder()
             .client(bootstrap)
-            .url(HttpUrl.get("https://cloudflare-dns.com/dns-query"))
+            .url("https://cloudflare-dns.com/dns-query".toHttpUrl())
             .bootstrapDnsHosts(
                 listOf(
                     InetAddress.getByName("1.1.1.1"),
